@@ -7,6 +7,6 @@ This subfolder contains some of my code for the Coursera Machine Learning Class.
 In Week 8 of the course covers the first Unsupervised learning algorithms which permit classification to a set of data without output values. 
 K-means algorithm is covered. The following codes are used: 
 *computeCentroids.m
-*findClosestCentroids.m
+**findClosestCentroids.m
 *kMeansInitCentroids.m
 *wk8_TestCode.rtf
